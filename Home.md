@@ -6,6 +6,10 @@ Mars Mechanica est une simulation de robots explorateurs et mineurs sur la plan�
 
 ## Documentation
 
+### [Installation](https://github.com/SofianeLasri/mars-mechanica/wiki/Installation)
+
+### [Interface](https://github.com/SofianeLasri/mars-mechanica/wiki/Interface)
+
 ### [Documentation Technique](https://github.com/SofianeLasri/mars-mechanica/wiki/Documentation-Technique)
 Une explication détaillée de l'architecture du projet, ses systèmes principaux et le fonctionnement interne des algorithmes.
 
