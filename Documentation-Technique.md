@@ -1,5 +1,3 @@
-# Documentation Technique - Mars Mechanica
-
 Ce document fournit une description technique détaillée du projet Mars Mechanica, expliquant son architecture, ses composants principaux et son fonctionnement interne.
 
 ## Table des matières
